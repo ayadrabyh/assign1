@@ -3,38 +3,185 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aya Ahmed Drabyh - CV</title>
+
+    <style>
+
+        /* TODO 1: Page and Font Styling */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f0f19;
+            color: #f1f1f1;
+            line-height: 1.8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .cv-container {
+            max-width: 900px;
+            margin: auto;
+            padding: 30px;
+            background-color: #181824;
+            border-radius: 12px;
+
+            /* TODO 6: Container Shadow */
+            box-shadow: 0 5px 30px rgba(0,0,0,0.3);
+        }
+
+        /* TODO 2: Gradient Header */
+        .cv-header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+            text-align: left;
+        }
+
+        .header-text {
+            flex: 1;
+        }
+
+        .cv-header h1 {
+            color: #4caf50;
+        }
+
+        /* TODO 7: Circular Profile Image */
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #4caf50;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+        }
+
+        figure {
+            margin: 0;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        /* TODO 3: Skills Tags */
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            display: inline-block;
+            background: #245c43;
+            margin: 5px;
+            border-radius: 20px;
+            padding: 5px 15px;
+        }
+
+        /* TODO 4: Education Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #444;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #245c43;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #252536;
+        }
+
+        /* TODO 5: Links Styling */
+        a {
+            color: #4caf50;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #81c784;
+            text-decoration: underline;
+        }
+
+        h2 {
+            color: #4caf50;
+        }
+
+        hr {
+            border: 1px solid #303040;
+            margin: 25px 0;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .cv-container {
+                padding: 15px;
+            }
+
+            .cv-header {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            table {
+                font-size: 12px;
+            }
+        }
+
+    </style>
 </head>
 
 <body>
 
+<div class="cv-container">
+
     <!-- TODO 2: HEADER -->
-    <h1>Aya Ahmed Drabyh</h1>
+    <header class="cv-header">
 
-    <h2>Management Information Systems Student</h2>
+        <div class="header-text">
 
-    <p>
-        I am a Management Information Systems student at Al-Aqsa University.
-        I am interested in technology, programming, data analysis, and business.
-        I enjoy learning new skills and solving problems.
-    </p>
+            <h1>Aya Ahmed Drabyh</h1>
 
-    <hr>
+            <h2>Management Information Systems Student</h2>
 
-    <!-- TODO 3: PHOTO -->
-    <figure>
-        <img src="photo.jpg"
-             alt="Aya Ahmed Drabyh Personal Photo"
-             width="200">
-        <figcaption>Aya Ahmed Drabyh</figcaption>
-    </figure>
+            <p>
+                I am a Management Information Systems student at Al-Aqsa University.
+                I am interested in technology, programming, data analysis, and business.
+                I enjoy learning new skills and solving problems.
+            </p>
+
+        </div>
+
+        <!-- TODO 7: PHOTO -->
+        <figure>
+            <img src="photo.jpg"
+                 alt="Aya Ahmed Drabyh Personal Photo"
+                 class="profile-photo">
+
+            <figcaption>Aya Ahmed Drabyh</figcaption>
+        </figure>
+
+    </header>
 
     <hr>
 
     <!-- TODO 4: SKILLS -->
     <h2>Skills</h2>
 
-    <ul>
+    <ul class="skills-list">
         <li>HTML</li>
         <li>Microsoft Office</li>
         <li>Data Analysis</li>
@@ -48,7 +195,7 @@
     <!-- TODO 5: EDUCATION -->
     <h2>Education</h2>
 
-    <table border="1">
+    <table>
 
         <thead>
             <tr>
@@ -59,6 +206,7 @@
         </thead>
 
         <tbody>
+
             <tr>
                 <td>2021</td>
                 <td>Kuwait Secondary School for Girls</td>
@@ -70,6 +218,7 @@
                 <td>Al-Aqsa University</td>
                 <td>Bachelor's Degree in Management Information Systems</td>
             </tr>
+
         </tbody>
 
     </table>
@@ -80,20 +229,31 @@
     <h2>Experience</h2>
 
     <ol>
+
         <li>
             Pharmacy Management System - Academic Project
-            <p>Analyzed and designed a pharmacy management system.</p>
+
+            <p>
+                Analyzed and designed a pharmacy management system.
+            </p>
         </li>
 
         <li>
             Hospital Network Design - Academic Project
-            <p>Designed a hospital network using Cisco Packet Tracer.</p>
+
+            <p>
+                Designed a hospital network using Cisco Packet Tracer.
+            </p>
         </li>
 
         <li>
             Cosmetics Website - Academic Project
-            <p>Created a cosmetics website using Blogger.</p>
+
+            <p>
+                Created a cosmetics website using Blogger.
+            </p>
         </li>
+
     </ol>
 
     <hr>
@@ -102,6 +262,7 @@
     <h2>Contact</h2>
 
     <ul>
+
         <li>
             <a href="mailto:ayadrabyh@gmail.com">
                 Email Me
@@ -120,9 +281,10 @@
                 GitHub
             </a>
         </li>
+
     </ul>
+
+</div>
 
 </body>
 </html>
-
-
