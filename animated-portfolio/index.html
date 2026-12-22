@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="معرض أعمال آية أحمد درابيه">
+    <title>Aya Ahmed - My Portfolio</title>
+
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<script>
+    const sections = document.querySelectorAll(
+        '.skills-section, .projects-section, .contact-section'
+    );
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('show');
+            }
+        });
+    }, {
+        threshold: 0.15
+    });
+
+    sections.forEach((section) => {
+        section.classList.add('reveal');
+        observer.observe(section);
+    });
+</script>
+
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">معرض أعمالي</div>
+
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">الرئيسية</a></li>
+                <li><a href="#skills" class="nav-link">المهارات</a></li>
+                <li><a href="#projects" class="nav-link">المشاريع</a></li>
+                <li><a href="#contact" class="nav-link">تواصل معي</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <h1>مرحباً، أنا آية أحمد درابيه</h1>
+
+        <h2>مطورة واجهات أمامية (Front-End)</h2>
+
+        <p>
+            أصمم تجارب ويب جميلة ومتجاوبة ومتحركة
+            باستخدام تقنيات CSS الحديثة.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn">شاهد أعمالي</a>
+            <a href="#contact" class="btn">تواصل معي</a>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills-section">
+        <h2>مهاراتي</h2>
+        <p>التقنيات والأدوات التي أعمل بها</p>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <span>🖥️</span>
+                <h3>HTML5</h3>
+                <p>وسوم دلالية وإمكانية الوصول</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🎨</span>
+                <h3>CSS3</h3>
+                <p>الحركات و Flexbox و Grid</p>
+            </div>
+
+            <div class="skill-card">
+                <span>⚡</span>
+                <h3>JavaScript</h3>
+                <p>ES6+ والتعامل مع DOM</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🛠️</span>
+                <h3>Git & GitHub</h3>
+                <p>إدارة الإصدارات والعمل الجماعي</p>
+            </div>
+
+            <div class="skill-card">
+                <span>📱</span>
+                <h3>التصميم المتجاوب</h3>
+                <p>البدء بتصميم الهاتف أولاً</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🌟</span>
+                <h3>Bootstrap</h3>
+                <p>بناء الواجهات بسرعة</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects-section">
+        <h2>مشاريعي</h2>
+        <p>بعض أعمالي الحديثة</p>
+
+       
+<div class="projects-container">
+
+    <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600"
+             alt="Pharmacy Management System">
+
+        <div class="project-overlay">
+            <h3>نظام إدارة صيدلية</h3>
+            <p>HTML, CSS, JavaScript</p>
+            <a href="#">عرض المشروع</a>
+        </div>
+    </div>
+
+    <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=600"
+             alt="Hospital Network Design">
+
+        <div class="project-overlay">
+            <h3>تصميم شبكة مستشفى</h3>
+            <p>Computer Networks</p>
+            <a href="#">عرض المشروع</a>
+        </div>
+    </div>
+
+    <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600"
+             alt="Cosmetics Website">
+
+        <div class="project-overlay">
+            <h3>موقع مستحضرات تجميل</h3>
+            <p>HTML, CSS, JavaScript</p>
+            <a href="#">عرض المشروع</a>
+        </div>
+    </div>
+
+</div>
+
+    
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+        <h2>تواصل معي</h2>
+        <p>لا تتردد في التواصل معي للتعاون أو لمجرد دردشة ودية.</p>
+
+        <div class="social-links">
+            <a href="mailto:aya@example.com">البريد الإلكتروني</a>
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>صمم بحركات CSS خالصة | جامعة الأقصى</p>
+    </footer>
+
+</body>
+</html>
