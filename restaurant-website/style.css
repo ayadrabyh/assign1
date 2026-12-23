@@ -1,0 +1,592 @@
+
+/* ===============================
+   MILANO - LUXURY RESTAURANT
+   Royal Burgundy & Black & Gold
+================================ */
+
+/* ---------- COLORS ---------- */
+
+:root {
+    --burgundy: #4b1729;
+    --burgundy-light: #68263c;
+    --black: #171416;
+    --black-soft: #211d20;
+    --gold: #c5a46d;
+    --gold-light: #dfc99f;
+    --cream: #f7f3ed;
+    --gray: #aaa2a0;
+    --white: #ffffff;
+}
+
+/* ---------- GENERAL ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--cream);
+    color: var(--black);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+::selection {
+    background: var(--burgundy);
+    color: var(--white);
+}
+
+/* ---------- NAVBAR ---------- */
+
+.milano-navbar {
+    background: rgba(23, 20, 22, 0.96);
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(197, 164, 109, 0.3);
+    backdrop-filter: blur(12px);
+}
+
+.milano-logo {
+    color: var(--gold) !important;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    line-height: 1;
+    text-align: center;
+}
+
+.milano-logo span {
+    display: block;
+    color: var(--white);
+    font-family: 'Cairo', sans-serif;
+    font-size: 8px;
+    letter-spacing: 3px;
+    margin-top: 6px;
+}
+
+.milano-navbar .nav-link {
+    color: #eee !important;
+    font-size: 14px;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.milano-navbar .nav-link:hover,
+.milano-navbar .nav-link.active {
+    color: var(--gold) !important;
+}
+
+.navbar-toggler {
+    border-color: var(--gold);
+}
+
+/* ---------- BUTTONS ---------- */
+
+.btn-gold {
+    background: var(--gold);
+    color: var(--black);
+    border: 1px solid var(--gold);
+    border-radius: 2px;
+    padding: 12px 27px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+    background: transparent;
+    color: var(--gold);
+    border-color: var(--gold);
+    transform: translateY(-3px);
+}
+
+/* ---------- HERO ---------- */
+
+.hero-section {
+    position: relative;
+    background: var(--black);
+}
+
+.hero-section .carousel-item {
+    height: 760px;
+    position: relative;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.65);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(20, 13, 17, 0.25),
+        rgba(20, 13, 17, 0.8)
+    );
+}
+
+.hero-caption {
+    position: absolute;
+    top: 50%;
+    bottom: auto;
+    right: 12%;
+    left: 12%;
+    transform: translateY(-40%);
+    text-align: center;
+    padding-bottom: 0;
+}
+
+.hero-eyebrow {
+    display: block;
+    color: var(--gold-light);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.hero-caption h1,
+.hero-caption h2 {
+    font-size: clamp(35px, 5vw, 68px);
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: var(--white);
+}
+
+.hero-caption h1 span {
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    letter-spacing: 5px;
+}
+
+.hero-caption p {
+    color: #eee;
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 2;
+}
+
+.carousel-indicators button {
+    background-color: var(--gold) !important;
+}
+
+/* ---------- INTRODUCTION ---------- */
+
+.intro-section {
+    background: var(--black);
+    color: var(--white);
+    padding: 90px 0 !important;
+}
+
+.section-eyebrow {
+    display: block;
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.section-title {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: inherit;
+}
+
+.gold-divider {
+    width: 65px;
+    height: 2px;
+    background: var(--gold);
+    margin: 22px auto;
+}
+
+.intro-text {
+    max-width: 720px;
+    margin: auto;
+    color: #c5bdbd;
+    line-height: 2.2;
+    font-size: 16px;
+}
+
+/* ---------- MENU ---------- */
+
+.menu-section {
+    background: var(--cream);
+    padding: 100px 0 !important;
+}
+
+.section-heading p {
+    color: #81797a;
+}
+
+.menu-card {
+    border: none;
+    border-radius: 3px;
+    overflow: hidden;
+    background: var(--white);
+    box-shadow: 0 8px 25px rgba(30, 20, 25, 0.08);
+    transition: all 0.4s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 40px rgba(75, 23, 41, 0.16);
+}
+
+.menu-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    height: 260px;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.menu-card:hover img {
+    transform: scale(1.08);
+}
+
+.menu-number {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: var(--burgundy);
+    color: var(--gold-light);
+    padding: 7px 13px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+}
+
+.menu-card .card-body {
+    padding: 25px;
+}
+
+.menu-card .card-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--burgundy);
+}
+
+.menu-price {
+    color: #9b7845;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    font-weight: 700;
+    direction: ltr;
+}
+
+.menu-card .card-text {
+    color: #81797a;
+    line-height: 1.9;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+/* ---------- ABOUT ---------- */
+
+.about-section {
+    background: var(--black-soft);
+    color: var(--white);
+    padding: 100px 0 !important;
+}
+
+.about-image-wrapper {
+    position: relative;
+    padding: 0 0 25px 25px;
+}
+
+.about-image {
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+    border: 1px solid rgba(197, 164, 109, 0.6);
+}
+
+.about-image-label {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: var(--burgundy);
+    color: var(--gold-light);
+    padding: 18px 25px;
+    border: 1px solid var(--gold);
+}
+
+.about-image-label span {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.about-image-label small {
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.about-section .section-title {
+    color: var(--white);
+}
+
+.about-section .gold-divider {
+    margin: 22px 0;
+}
+
+.about-section p {
+    color: #c3babc;
+    line-height: 2.1;
+    font-size: 15px;
+}
+
+.about-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.about-feature {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--gold-light);
+    font-size: 13px;
+}
+
+.about-feature i {
+    color: var(--gold);
+    font-size: 20px;
+}
+
+/* ---------- BOOKING ---------- */
+
+.booking-section {
+    background:
+        linear-gradient(rgba(49, 15, 29, 0.92), rgba(25, 17, 21, 0.95)),
+        url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=85")
+        center/cover;
+    padding: 100px 0 !important;
+    color: var(--white);
+}
+
+.booking-section .section-title {
+    color: var(--white);
+}
+
+.booking-text {
+    color: #ddd0d2;
+    margin-bottom: 30px;
+}
+
+/* ---------- BOOKING MODAL ---------- */
+
+.booking-modal {
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    background: var(--cream);
+}
+
+.booking-modal .modal-header {
+    background: var(--black);
+    color: var(--white);
+    border-bottom: 1px solid var(--gold);
+    padding: 22px;
+}
+
+.booking-modal .modal-title {
+    color: var(--gold-light);
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.booking-modal .btn-close {
+    filter: invert(1);
+}
+
+.booking-modal .modal-body {
+    padding: 25px;
+}
+
+.booking-modal .form-label {
+    font-weight: 700;
+    color: var(--burgundy);
+}
+
+.booking-modal .form-control,
+.booking-modal .form-select {
+    border: 1px solid #d7ceca;
+    border-radius: 2px;
+    padding: 11px;
+    background-color: #fff;
+}
+
+.booking-modal .form-control:focus,
+.booking-modal .form-select:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 0.2rem rgba(197, 164, 109, 0.2);
+}
+
+/* ---------- FOOTER ---------- */
+
+.milano-footer {
+    background: #141114;
+    color: #ddd;
+    border-top: 2px solid var(--gold);
+}
+
+.footer-logo {
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 5px;
+}
+
+.footer-description {
+    color: #a9a0a3;
+    line-height: 2;
+    max-width: 330px;
+}
+
+.footer-heading {
+    color: var(--gold-light);
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.milano-footer p {
+    color: #a9a0a3;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: var(--gold);
+    color: var(--black);
+    transform: translateY(-4px);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(197, 164, 109, 0.25);
+}
+
+.footer-bottom p {
+    margin-bottom: 7px;
+}
+
+.footer-bottom span {
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+@media (max-width: 991px) {
+
+    .milano-navbar .navbar-collapse {
+        padding-top: 20px;
+    }
+
+    .milano-navbar .nav-link {
+        margin: 8px 0;
+    }
+
+    .hero-section .carousel-item {
+        height: 650px;
+    }
+
+    .hero-caption {
+        right: 8%;
+        left: 8%;
+    }
+
+    .about-image {
+        height: 400px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .milano-logo {
+        font-size: 28px;
+    }
+
+    .hero-section .carousel-item {
+        height: 570px;
+    }
+
+    .hero-caption h1,
+    .hero-caption h2 {
+        font-size: 34px;
+    }
+
+    .hero-caption p {
+        font-size: 14px;
+    }
+
+    .hero-eyebrow {
+        font-size: 13px;
+        letter-spacing: 3px;
+    }
+
+    .menu-section,
+    .about-section,
+    .booking-section {
+        padding: 65px 0 !important;
+    }
+
+    .menu-image-wrapper {
+        height: 230px;
+    }
+
+    .about-image {
+        height: 300px;
+    }
+
+    .about-features {
+        flex-direction: column;
+    }
+
+    .footer-logo {
+        font-size: 34px;
+    }
+}
