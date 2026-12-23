@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تطبيق بسيط لتنظيم وإدارة المهام اليومية">
+    <title>قائمة مهامي | To-Do List</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+    <h2>✨ My Daily Tasks</h2>
+    <p>خطّط ليومك، أنجز أهدافك، واصنع نجاحك</p>
+</header>
+
+    <main class="container">
+
+        <h1>قائمة مهامي</h1>
+        <p class="subtitle">كن منظماً ومنتجاً</p>
+
+        <div class="input-section">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="ما المهمة التي تريد إنجازها؟"
+            >
+            <button id="addTaskBtn">إضافة</button>
+        </div>
+
+        <div class="controls">
+
+            <button id="deleteCompletedBtn" class="delete-btn">
+                حذف المكتملة
+            </button>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">
+                    الكل
+                </button>
+
+                <button class="filter-btn" data-filter="active">
+                    النشطة
+                </button>
+
+                <button class="filter-btn" data-filter="completed">
+                    المكتملة
+                </button>
+            </div>
+
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <div id="emptyMessage" class="empty-message">
+            <span>☑</span>
+            <p>لا توجد مهام بعد. أضف مهمة من الأعلى!</p>
+        </div>
+
+        <p class="counter">
+            المهام المتبقية: <span id="remainingCount">0</span>
+        </p>
+
+    </main>
+
+    <footer>
+        جامعة الأقصى - كلية الإدارة - تصميم وإدارة مواقع الإنترنت 1
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
